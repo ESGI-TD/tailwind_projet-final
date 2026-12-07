@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+
+</head>
+<body class="text-black dark:text-white bg-white dark:bg-black">
+
+    <nav class="sticky top-0 z-20 bg-white text-dark dark:bg-black dark:text-white">
+      <div class="container m-auto flex items-center justify-between px-4 py-2">
+        <a href="#"><img src="asset/logo.png" alt="Logo Maison Leclaire" class="h-10"></a>
+        <button id="burger" class="md:hidden relative z-10 text-2xl" aria-label="Menu">☰</button>
+        <ul id="menu" class="hidden md:flex md:gap-6 font-main font-bold max-md:fixed max-md:inset-0 max-md:bg-black max-md:[&:not(.hidden)]:flex max-md:flex-col max-md:items-center max-md:justify-center max-md:gap-8 [&_a]:border-t-2 [&_a]:border-transparent [&_a]:pt-1 [&_a]:transition-colors [&_a.active]:border-primary [&_a.active]:text-primary">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#maisonleclaire" class="uppercase text-sm">Maison Leclaire</a></li>
+            <li><a href="#services">Nos services</a></li>
+            <li><a href="#valeurs">Nos valeurs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="relative h-[480px] w-full bg-[url('asset/bg11.png')] bg-center bg-no-repeat bg-cover flex items-center justify-center">
+        <div 
+            class="
+                absolute bg-gray-400/10 inset-0 m-4 flex items-center justify-center 
+                md:w-64 md:h-fit md:py-4 md:m-auto
+                lg:w-80
+            "
+        >
+            <img src="asset/logo.png" alt="Logo Maison Leclaire" class="w-4/5">
+        </div>
+    </header>
+
+    <main>
+        <section class="w-full flex flex-col items-center my-4 gap-4">
+            <button class="border bg-primary text-black px-4 py-2 m-auto hover:bg-black hover:text-primary active:scale-90">Commandez via notre application !</button>
+            <p class="text-center mx-3">Elle a été développée sur-mesure pour faciliter vos prises de commandes et améliorer nos services. <br> Pour vous connecter, contactez votre commercial ou notre service télévente ! </p>
+    
+            <div tabindex="0" id="maisonleclaire" class="scroll-mt-20 relative flex flex-col items-center gap-4 p-8 max-w-[980px] rounded m-4">
+                <div class="absolute inset-0 rounded pointer-events-none shadow-[0_0_30px_var(--color-primary)] "></div>
+                <h2 class="text-2xl font-bold font-main text-primary mb-4">MAISON LECLAIRE</h2>
+                <p class="text-center">Chaque jour depuis plus de 40 ans, la Maison Leclaire distribue des fruits et légumes destinés à la restauration de Lille et sa région. C’est par sa volonté d’offrir en toute confiance des produits d’une grande qualité qu’elle s’est aujourd’hui imposée comme partenaire de référence des métiers de bouche et primeurs.</p>
+            </div>
+        </section>
+
+        <div class="hidden md:block">
+            <img src="asset/pumpkin.jpeg" alt="2 citrouilles" class="w-full h-48 object-cover object-center">
+        </div>
+
+        <section id="services" class="container m-auto scroll-mt-20 ">
+            <article tabindex="0" class="flex m-8 group rounded-lg overflow-hidden shadow-[0_0_40px_rgba(166,191,158,0.1)]">
+                <img src="asset/img2.jpeg" alt="plusieurs variétée de citron" class="w-1/5 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                <div class="flex flex-col items-center justify-center gap-4 m-4 px-4 pb-6">
+                    <h3 class="text-2xl font-bold font-main text-primary mb-6 pt-4">Sourcing</h3>
+                    <p class="text-center text-sm md:text-base lg:text-lg">Nous sélectionnons les meilleurs « fruits et légumes » main dans la main avec nos producteurs locaux et nationaux. Notre étroite collaboration est née autour d’une valeur commune : la passion du métier. Cette proximité nous permet de privilégier les circuits courts et de mettre à l’honneur les produits frais issus de notre terroir qui font la fierté de la maison depuis plus de 40 ans. </p>
+                </div>
+            </article>
+            
+            <article tabindex="0" class="flex flex-row-reverse m-8 group rounded-lg overflow-hidden shadow-[0_0_40px_rgba(166,191,158,0.1)]">
+                <img src="asset/passionfruit.jpeg" alt="plusieurs fruit du dragon" class="w-1/5 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                <div class="flex flex-col items-center justify-center gap-4 m-4 px-4 pb-6" >
+                    <h3 class="text-2xl font-bold font-main text-primary mb-6 text-center pt-4">Accompagnement dynamique et personnalisé</h3>
+                    <p class="text-center text-sm md:text-base lg:text-lg">Forte de son expérience depuis 1979, notre maison s’engage au quotidien à mettre son savoir-faire au service de vos exigences. Avec la volonté d’évoluer à vos côtés tout en conservant nos traditions familiales, notre équipe dynamique et dévouée vous offre le confort d’un service personnalisé de qualité.</p>
+                </div>
+            </article>
+
+            <article tabindex="0" class="flex m-8 group rounded-lg overflow-hidden shadow-[0_0_40px_rgba(166,191,158,0.1)]">
+                <img src="asset/carrot.jpeg" alt="plusieurs variétée de carottes" class="w-1/5 object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                <div class="flex flex-col items-center justify-center gap-4 m-4 px-4 pb-6">
+                    <h3 class="text-2xl font-bold font-main text-primary mb-6 pt-4">Livraison</h3>
+                    <p class="text-center text-sm md:text-base lg:text-lg">Pour compléter notre qualité de service, la livraison des marchandises est assurée 6j/7j du lundi au samedi sur tout le secteur de Lille et sa périphérie, et en région proche. Vous pouvez commander jusqu’à 1h du matin et être livrés au petit matin !</p>
+                </div>
+            </article>
+        </section>
+
+        <div class="hidden md:block">
+            <img src="asset/idk.jpeg" alt="zoom sur des baies claire" class="w-full h-48 object-cover object-center">
+        </div>
+
+        <section id="valeurs" class="container mx-auto scroll-mt-20 ">
+            <h2 class="my-10 mx-auto mb-24 text-center text-4xl text-primary">Nos valeurs</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-15 m-4">
+                <article tabindex="0" class="relative rounded border border-transparent hover:border-primary transition-colors duration-500 shadow-2xl pb-8">
+                    <div class="absolute -top-8 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-primary flex items-center justify-center">
+                        <svg class="w-7 h-7 text-white dark:text-black" fill='currentColor' xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1792 1792"><path d="M1698 94q94 94 94 226.5t-94 225.5l-225 223 104 104q10 10 10 23t-10 23l-210 210q-10 10-23 10t-23-10l-105-105-603 603q-37 37-90 37h-203l-256 128-64-64 128-256v-203q0-53 37-90l603-603-105-105q-10-10-10-23t10-23l210-210q10-10 23-10t23 10l104 104 223-225q93-94 225.5-94t226.5 94zm-1186 1378l576-576-192-192-576 576v192h192z"></path></svg>
+                    </div>
+                    <h3 class="text-center text-2xl font-bold font-main text-primary my-10">Qualité</h3>
+                    <p class=" px-8 text-center">Animés par l’exigence, nous mettons au cœur de nos préoccupations la qualité des fruits et légumes que nous servons en valorisant la saisonnalité et le savoir-faire des artisans. C’est ainsi que la relation de confiance que nous entretenons avec nos clients est née.</p>
+                </article>
+                
+                <article tabindex="0" class="relative rounded border border-transparent hover:border-primary transition-colors duration-500 shadow-2xl pb-8">
+                    <div class="absolute -top-8 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-primary flex items-center justify-center">
+                        <svg class="w-7 h-7 text-white dark:text-black" fill='currentColor' xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1792 1792"><path d="M1024 544v448q0 14-9 23t-23 9h-320q-14 0-23-9t-9-23v-64q0-14 9-23t23-9h224v-352q0-14 9-23t23-9h64q14 0 23 9t9 23zm416 352q0-148-73-273t-198-198-273-73-273 73-198 198-73 273 73 273 198 198 273 73 273-73 198-198 73-273zm224 0q0 209-103 385.5t-279.5 279.5-385.5 103-385.5-103-279.5-279.5-103-385.5 103-385.5 279.5-279.5 385.5-103 385.5 103 279.5 279.5 103 385.5z"></path></svg>
+                    </div>
+                    <h3 class="text-center text-2xl font-bold font-main text-primary my-10">Réactivité</h3>
+                    <p class=" px-8 text-center">Réactivité et disponibilité sont les mots d’ordre sur toute la chaîne. Tous les jours, notre équipe est à votre écoute et met son savoir-faire à votre disposition pour répondre à l’ensemble de vos besoins. Installés sur le MIN de Lomme, nous sommes au plus proche de nos producteurs et pouvons ainsi assurer un service ultra-réactif.</p>
+                </article>
+
+                <article tabindex="0" class="relative rounded border border-transparent hover:border-primary transition-colors duration-500 shadow-2xl pb-8">
+                    <div class="absolute -top-8 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-primary flex items-center justify-center">
+                        <svg class="w-7 h-7 text-white dark:text-black" fill='currentColor' xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1792 1792"><path d="M896 1664q-26 0-44-18l-624-602q-10-8-27.5-26t-55.5-65.5-68-97.5-53.5-121-23.5-138q0-220 127-344t351-124q62 0 126.5 21.5t120 58 95.5 68.5 76 68q36-36 76-68t95.5-68.5 120-58 126.5-21.5q224 0 351 124t127 344q0 221-229 450l-623 600q-18 18-44 18z"></path></svg>
+                    </div>
+                    <h3 class="text-center text-2xl font-bold font-main text-primary my-10">Qualité</h3>
+                    <p class=" px-8 text-center">Passionnés et investis, nous attachons une importance toute particulière au respect des saisons et des produits. Nous sélectionnons des produits ultra frais, étant pour certains porteurs de labels de qualité attestant des techniques de production et de la qualité des produits.</p>
+                </article>
+            </div>
+        </section>
+
+        <div class="hidden md:block">
+            <img src="asset/tomato.jpeg" alt="plusieurs variétée de tomate" class="w-full h-48 object-cover object-center">
+        </div>
+
+        <section id="contact" class="container m-auto my-8 scroll-mt-20 ">
+            <h2 class="text-2xl font-bold font-main text-primary mb-6 text-center">Contactez-nous</h2>
+
+            <div class="md:flex gap-4 my-4">
+                <div tabindex="0" class="border border-primary w-full md:w-80 p-8 flex flex-col gap-4 rounded">
+
+                    <div class="flex flex-col gap-4">
+                        <div class="flex gap-2">
+                            <svg class="w-4" fill='currentColor' viewBox="0 0 1792 1792"><path d="M1472 992v480q0 26-19 45t-45 19h-384v-384h-256v384h-384q-26 0-45-19t-19-45v-480q0-1 .5-3t.5-3l575-474 575 474q1 2 1 6zm223-69l-62 74q-8 9-21 11h-3q-13 0-21-7l-692-577-692 577q-12 8-24 7-13-2-21-11l-62-74q-8-10-7-23.5t11-21.5l719-599q32-26 76-26t76 26l244 204v-195q0-14 9-23t23-9h192q14 0 23 9t9 23v408l219 182q10 8 11 21.5t-7 23.5z"></path></svg>
+                            <p>MAISON LECLAIRE</p>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-4" fill='currentColor' viewBox="0 0 1792 1792"><path d="M1152 640q0-106-75-181t-181-75-181 75-75 181 75 181 181 75 181-75 75-181zm256 0q0 109-33 179l-364 774q-16 33-47.5 52t-67.5 19-67.5-19-46.5-52l-365-774q-33-70-33-179 0-212 150-362t362-150 362 150 150 362z"></path></svg>
+                            <p> 
+                                5ème avenue <br>
+                                Marché intérêt national de Lomme <br>
+                                59160 Lille <br>
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-center">Du <span class="font-bold">Lundi</span> au <span class="font-bold">Samedi 24/24</span></p>
+                    <p class="text-center">03 20 92 02 90</p>
+                    <p class="text-center">televente@maisonleclaire.fr</p>
+                    <div class="flex items-center gap-4 m-auto">
+                        <a href="#" aria-label="Facebook">
+                            <svg class="h-6 w-6 fill-[#1877F2]" viewBox="0 0 320 512"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg class="h-6 w-6 fill-[#0A66C2]" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-25.1 42.5-48.3 89.5-48.3 94 0 111.28 61.9 111.28 132.3V448z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg class="h-6 w-6 stroke-[#E4405F]" viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="0.5" fill="#E4405F"/></svg>
+                        </a>
+                    </div>
+                    <iframe class="map-container entered loaded" tabindex="-1" style="border: none; width: 100%; height: 100%;" data-src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBhiWJknGbS7LdN1Khxnh0pVjK9EMhlXQQ&amp;language=fr&amp;q=5%C3%A8me+avenue%2C+March%C3%A9+int%C3%A9r%C3%AAt+national+de+Lomme%2C+59160+Lille&amp;zoom=15" data-ll-status="loaded" src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBhiWJknGbS7LdN1Khxnh0pVjK9EMhlXQQ&amp;language=fr&amp;q=5%C3%A8me+avenue%2C+March%C3%A9+int%C3%A9r%C3%AAt+national+de+Lomme%2C+59160+Lille&amp;zoom=15"></iframe>
+                </div>
+
+                <div tabindex="0"                class="p-8 mx-auto shadow-2xl shadow-primary rounded">
+                    <h2 class="text-2xl font-bold font-main text-primary mb-6">Ecrivez-nous</h2>
+                    <p class="mb-4">Vous souhaitez des renseignements, laissez nous un message avec votre demande et vos coordonnées et nous vous rappelerons dans les plus brefs délais !</p>
+                    <form id="contact-form" novalidate class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                        <div>
+                            <label for="nom" class="block mb-2">Nom</label>
+                            <input type="text" id="nom" name="nom" required class="w-full h-9 px-2 rounded  border-1 border-black dark:border-white outline-none focus:border-primary aria-invalid:border-red-500">
+                        </div>
+                        <div>
+                            <label for="prenom" class="block mb-2">Prénom</label>
+                            <input type="text" id="prenom" name="prenom" required class="w-full h-9 px-2 rounded  border-1 border-black dark:border-white outline-none focus:border-primary aria-invalid:border-red-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2">Email</label>
+                            <input type="email" id="email" name="email" required class="w-full h-9 px-2 rounded  border-1 border-black dark:border-white outline-none focus:border-primary aria-invalid:border-red-500">
+                        </div>
+                        <div>
+                            <label for="telephone" class="block mb-2">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" pattern="(\+33|0)[1-9]( ?[0-9]{2}){4}" class="w-full h-9 px-2 rounded border-1 border-black dark:border-white outline-none focus:border-primary aria-invalid:border-red-500">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label for="sujet" class="block mb-2">Sujet</label>
+                            <input type="text" id="sujet" name="sujet" required class="w-full h-9 px-2 rounded  border-1 border-black dark:border-white outline-none focus:border-primary aria-invalid:border-red-500">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label for="message" class="block mb-2">Message</label>
+                            <textarea id="message" name="message" required minlength="10" class="w-full h-30 px-2 py-1 rounded border-1 border-black dark:border-white outline-none focus:border-primary aria-invalid:border-red-500"></textarea>
+                        </div>
+                        <p id="form-feedback" aria-live="polite" class="hidden md:col-span-2 p-3 rounded"></p>
+                        <div class="md:col-span-2 flex justify-end">
+                            <button type="submit" class="border bg-primary px-4 py-2 hover:bg-black hover:text-primary active:scale-90 hover:cursor-pointer">Envoyer</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="container m-auto my-10 grid grid-cols-1 md:grid-cols-3 gap-8 p-4 md:p-0">
+        <div class="flex flex-col items-start gap-4">
+            <p>©2023 MAISON LECLAIRE</p>
+            <a href="#contact" class="border bg-primary text-black px-4 py-2 hover:bg-black hover:text-primary active:scale-90">Contact</a>
+        </div>
+
+        <div class="flex flex-col gap-2">
+            <p tabindex="0" class="flex items-center gap-3">
+                <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-6h4v6h5v-8h3z"/></svg>
+                MAISON LECLAIRE
+            </p>
+            <div tabindex="0" class="flex items-start gap-3">
+                <svg class="w-4 h-4 mt-1 shrink-0 fill-white" viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+                <p>
+                    5ème avenue<br>
+                    Marché intérêt national de Lomme<br>
+                    59160 Lille
+                </p>
+            </div>
+            <p tabindex="0" class="flex items-center gap-3">
+                <svg class="w-4 h-4 fill-white" viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+                03 20 92 02 90
+            </p>
+            <a tabindex="0" href="#" class="ml-3">
+                >   Mentions légales
+            </a>
+        </div>
+
+        <p>Du <strong>lundi</strong> au <strong>samedi</strong> 24/24</p>
+    </footer>
+
+    <button id="theme-toggle" aria-label="Light / Dark" class="fixed bottom-4 right-4 z-30 w-12 h-12 rounded-full bg-primary text-black flex items-center justify-center shadow-lg cursor-pointer transition active:scale-90">
+        <svg class="w-6 h-6 dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="w-6 h-6 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+
+    <script>
+        document.getElementById('burger').addEventListener('click', () => {
+            document.getElementById('menu').classList.toggle('hidden');
+        });
+
+        const menuLinks = document.querySelectorAll('#menu a');
+        function updateActiveLink() {
+            let current = '#';
+            menuLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                const section = href.length > 1 ? document.querySelector(href) : null;
+                if (section && section.getBoundingClientRect().top <= 100) current = href;
+            });
+            menuLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === current));
+        }
+        window.addEventListener('scroll', updateActiveLink);
+        updateActiveLink();
+
+        document.getElementById('theme-toggle').addEventListener('click', () => {
+            const html = document.documentElement;
+            html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark';
+        });
+
+        const form = document.getElementById('contact-form');
+        const feedback = document.getElementById('form-feedback');
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            let valid = true;
+
+            form.querySelectorAll('input, textarea').forEach(field => {
+                let error = field.parentElement.querySelector('.error');
+                if (!error) {
+                    error = document.createElement('p');
+                    error.className = 'error text-red-500 text-sm mt-1';
+                    field.after(error);
+                }
+                if (field.checkValidity()) {
+                    field.removeAttribute('aria-invalid');
+                    error.textContent = '';
+                } else {
+                    field.setAttribute('aria-invalid', 'true');
+                    error.textContent = field.validationMessage;
+                    valid = false;
+                }
+            });
+
+            feedback.classList.remove('hidden', 'bg-primary', 'text-black', 'bg-red-500', 'text-white');
+            if (valid) {
+                feedback.textContent = 'Merci, votre message a bien été envoyé !';
+                feedback.classList.add('bg-primary', 'text-black');
+                form.reset();
+            } else {
+                feedback.textContent = 'Veuillez corriger les champs en rouge.';
+                feedback.classList.add('bg-red-500', 'text-white');
+            }
+        });
+    </script>
+</body>
+</html>
